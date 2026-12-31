@@ -1,0 +1,16 @@
+# Dependencies & builds
+node_modules/
+dist/
+*.local
+
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.db
+
+# Logs & OS files
+*.log
+.DS_Store
+.env
+.env.*
